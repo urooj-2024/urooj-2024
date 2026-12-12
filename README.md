@@ -20,12 +20,13 @@
 
 I'm an **AI Engineer at [Bilytica](https://bilytica.com)** who builds AI systems that run in production, not just in notebooks.
 
-- 📄 **Document AI pipelines** that turn scanned PDFs into clean, classified data at the scale of **hundreds of thousands of pages**
-- ⚡ **vision-language OCR models served with vLLM**, in **Docker on GPU servers**
+- 🏛️ Built the **Document AI platform for FBR (Federal Board of Revenue, Pakistan)**: OCR + classification over **hundreds of thousands of pages**
+- ⚡ **self-deployed vision-language OCR models on GPU servers**, served with **vLLM** in **Docker** and called from my own pipeline code
 - 🤖 **RAG chatbots** that answer questions from large document collections
 - 🧩 **rule-based and ML classifiers**, regression-tested against real database snapshots
 - 🌍 **Urdu/Arabic right-to-left OCR**, with RTL-correct PDF and Word export
 - 🏅 **Huawei Cloud Certified Developer Associate – AI (HCCDA-AI)**
+- 🧑‍💻 **AI-assisted development expert**: I ship faster with **Claude Code** and **Cursor**
 - 🌱 Currently going deeper into **LLM agents and MLOps**
 
 <br clear="right" />
@@ -53,18 +54,41 @@ I'm an **AI Engineer at [Bilytica](https://bilytica.com)** who builds AI systems
   <img src="https://img.shields.io/badge/Huawei%20Cloud-C7000B?style=for-the-badge&logo=huawei&logoColor=white" />
 </p>
 
+**AI-assisted development**
+<p align="center">
+  <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white" />
+  <img src="https://img.shields.io/badge/Claude-191919?style=for-the-badge&logo=anthropic&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" />
+  <img src="https://img.shields.io/badge/DeepSeek%20API-4D6BFE?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Prompt%20Engineering-5EEAD4?style=for-the-badge&logoColor=black" />
+</p>
+
 ---
 
 ## 🚀 Featured Work
+
+### 🏛️ FBR Document AI Platform · Federal Board of Revenue, Pakistan
+<sub>**Production · client: FBR** · code is private</sub>
+
+I built this end to end. **OCR and classification are two separate services**, connected through SQL Server:
+
+1. **Deployed the OCR model myself:** Surya vision-language OCR, served with **vLLM** in its own Docker container on an **NVIDIA GPU** server, behind an OpenAI-compatible API.
+2. **Called it from my own code:** a parallel Python **OCR worker** sends each page to the model API, with checkpoints, a duplicate filter, date normalization and error repair.
+3. **Stored everything in SQL Server:** OCR text and metadata per page, plus a job queue.
+4. **Connected the classifier:** a separate **classifier pipeline** picks up pending files from the database, reads the ID from the file name, gets the employee name with one DeepSeek call, and labels every page with a **133-rule Rule Book**, saving the category and the rule that set it.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/urooj-2024/urooj-2024/main/assets/fbr-pipeline.svg" width="100%" alt="FBR Document AI Platform architecture: OCR service and classifier service" />
+</p>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🏛️ Large-Scale Document AI Pipeline
-<sub>**Production · private client work**</sub>
+### 📄 OCR at scale (FBR)
+<sub>**Production · client: FBR**</sub>
 
-End-to-end system that OCRs scanned public-sector records and classifies every page automatically.
+End-to-end system that OCRs scanned FBR employee records and classifies every page automatically.
 - **Hundreds of thousands** of pages processed
 - Surya OCR on **vLLM** · **Docker** · **GPU**
 - Results in **SQL Server**
@@ -75,8 +99,8 @@ End-to-end system that OCRs scanned public-sector records and classifies every p
 </td>
 <td width="50%" valign="top">
 
-### 🤖 AI Document Chatbot (RAG)
-<sub>**Private client work**</sub>
+### 🤖 AI Document Chatbot (RAG) (FBR)
+<sub>**Client: FBR** · private code</sub>
 
 Retrieval-augmented Q&A over large document collections: backend APIs, document retrieval and a web frontend, so users get grounded answers from their own documents.
 
@@ -94,7 +118,7 @@ Right-to-left OCR with correctly formatted **RTL PDF and Word** export.
 </table>
 
 ### 🧠 Case study: From LLM to Rule Book
-<sub>**Production · private client work** · [Read the full case study →](https://urooj-2024.github.io/classifier.html)</sub>
+<sub>**Production · client: FBR** · [Read the full case study →](https://urooj-2024.github.io/classifier.html)</sub>
 
 Version 1 asked an LLM (DeepSeek) to classify **every page**. I rebuilt it as a **133-rule Python classifier** in 13 rule families, and kept the LLM only for reading the employee's name, **once per file**.
 
@@ -137,10 +161,11 @@ flowchart LR
 ## 💼 Experience
 
 **AI Engineer · Bilytica** &nbsp;·&nbsp; *2025 – Present* &nbsp;·&nbsp; Pakistan
-- Built and run a production OCR + document classification pipeline over hundreds of thousands of scanned pages.
-- Deployed vision-language OCR models with vLLM in Docker on GPU infrastructure.
+- Built the **FBR (Federal Board of Revenue) Document AI platform**: production OCR + page classification over hundreds of thousands of scanned pages.
+- Self-deployed the Surya OCR model with vLLM in Docker on an NVIDIA GPU server, and wrote the parallel OCR worker that calls it.
 - Replaced per-page LLM (DeepSeek) classification with a 133-rule Python classifier: one LLM call per file instead of one per page, and every label traceable to its rule.
-- Built a RAG-based document chatbot (retrieval backend, APIs and web frontend).
+- Built a RAG-based document chatbot for FBR (retrieval backend, APIs and web frontend).
+- Use Claude Code and Cursor daily to design, build and debug production code faster.
 - Delivered multilingual (Urdu/Arabic) OCR with RTL-aware PDF and Word export.
 
 ## 🎓 Education
