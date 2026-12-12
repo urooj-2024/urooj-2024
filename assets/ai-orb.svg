@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+  <defs>
+    <radialGradient id="core" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#5eead4" stop-opacity="0.9"/>
+      <stop offset="60%" stop-color="#818cf8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#0b0f17" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ln" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5eead4"/><stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+    <style>
+      .ring{fill:none;stroke:url(#ln);stroke-width:1.2;opacity:.55;transform-origin:150px 150px}
+      .r1{animation:spin 18s linear infinite}
+      .r2{animation:spin 26s linear infinite reverse}
+      .r3{animation:spin 40s linear infinite}
+      .edge{stroke:url(#ln);stroke-width:1;opacity:.35;stroke-dasharray:4 6;animation:flow 3s linear infinite}
+      .node{fill:#5eead4;transform-box:fill-box;transform-origin:center;animation:pulse 2.4s ease-in-out infinite}
+      .n2{fill:#818cf8;animation-delay:.6s}.n3{animation-delay:1.2s}.n4{fill:#818cf8;animation-delay:1.8s}
+      .glow{transform-origin:150px 150px;animation:breathe 4s ease-in-out infinite}
+      @keyframes spin{to{transform:rotate(360deg)}}
+      @keyframes flow{to{stroke-dashoffset:-20}}
+      @keyframes pulse{0%,100%{transform:scale(1);opacity:.9}50%{transform:scale(1.6);opacity:.5}}
+      @keyframes breathe{0%,100%{transform:scale(.92);opacity:.8}50%{transform:scale(1.05);opacity:1}}
+    </style>
+  </defs>
+  <circle class="glow" cx="150" cy="150" r="90" fill="url(#core)"/>
+  <ellipse class="ring r1" cx="150" cy="150" rx="120" ry="48"/>
+  <ellipse class="ring r2" cx="150" cy="150" rx="48" ry="120"/>
+  <circle class="ring r3" cx="150" cy="150" r="128" stroke-dasharray="2 10"/>
+  <g>
+    <line class="edge" x1="150" y1="150" x2="70" y2="95"/>
+    <line class="edge" x1="150" y1="150" x2="235" y2="105"/>
+    <line class="edge" x1="150" y1="150" x2="85" y2="215"/>
+    <line class="edge" x1="150" y1="150" x2="220" y2="210"/>
+    <line class="edge" x1="70" y1="95" x2="150" y2="55"/>
+    <line class="edge" x1="235" y1="105" x2="150" y2="55"/>
+    <line class="edge" x1="85" y1="215" x2="150" y2="248"/>
+    <line class="edge" x1="220" y1="210" x2="150" y2="248"/>
+  </g>
+  <circle class="node" cx="70" cy="95" r="5"/>
+  <circle class="node n2" cx="235" cy="105" r="5"/>
+  <circle class="node n3" cx="85" cy="215" r="5"/>
+  <circle class="node n4" cx="220" cy="210" r="5"/>
+  <circle class="node n2" cx="150" cy="55" r="4"/>
+  <circle class="node n3" cx="150" cy="248" r="4"/>
+  <text x="150" y="157" text-anchor="middle" font-family="Fira Code,Consolas,monospace" font-size="22" font-weight="700" fill="#e6ebf5">AI</text>
+</svg>
