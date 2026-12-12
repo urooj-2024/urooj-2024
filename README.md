@@ -158,15 +158,15 @@ flowchart LR
 > Client code is private. Happy to talk about the architecture.
 
 ### 🧪 More projects: AI apps, automations and dashboards
-<sub>Client work and proofs of concept · client names kept private</sub>
+<sub>Client work and proofs of concept</sub>
 
 | Project | What it does | Stack |
 |---|---|---|
-| 📊 **AI Profit Analytics Dashboard** | Profit, customer-profitability (whale curve), tariff/HS-code analysis, AI Q&A recommendations and a report builder for a Saudi aluminium manufacturer (AR/EN) | React · Supabase · LLM |
+| 📊 **ALUPCO AI Profit Analytics Dashboard** | Profit, customer-profitability (whale curve), tariff/HS-code analysis, AI Q&A recommendations and a report builder for ALUPCO, a Saudi aluminium manufacturer (AR/EN) | React · Supabase · LLM |
 | 🏥 **AI Emergency Department Command Center** | Patient flow, predicted arrivals by triage level, smart alerts, decision-support chatbot, staffing and bed simulation | React · predictive analytics · AI chatbot |
 | 💳 **AI Loan Platform** | Step-by-step loan applications, AI loan assistant, admin analytics and fraud detection | React · AI assistant |
-| 🎓 **Teacher Development Platform** | Courses, learning paths with progress, jobs board and an AI wellbeing chatbot (AR/EN) | React · Lovable · AI chatbot |
-| 🧑‍💼 **Careers & Training Program Portal** *(live)* | Program listings, applications, custom form builder (AR/EN) and an admin portal with charts | React · Supabase |
+| 🎓 **Aanaab Teacher Development Platform** | Saudi teacher training: courses, learning paths with progress, jobs board and an AI wellbeing chatbot (AR/EN) | React · Lovable · AI chatbot |
+| 🧑‍💼 **AZM Careers & Training Program Portal** *(live)* | Program listings, applications, custom form builder (AR/EN) and an admin portal with charts | React · Supabase |
 | 🤖 **CRM Overdue-Activity Auto-Reply** | Finds overdue CRM activities, an LLM drafts a follow-up email and Gmail sends it | n8n · Supabase · LLM · Gmail |
 | 📰 **Automated LinkedIn Content Engine** | RSS news → ChatGPT post → DALL-E 3 image → auto-published to LinkedIn | Make.com · OpenAI · LinkedIn API |
 | 🧭 **AI Readiness Assessment & Blueprint** | AI readiness scores, use cases (contract monitoring, smart chat) and a Power BI reporting plan for a utilities company | AI strategy · Power BI |
