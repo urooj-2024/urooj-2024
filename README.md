@@ -117,10 +117,15 @@ Interactive dashboards for sales analysis, KPIs and business insights.
 
 ---
 
-## 🎓 Certifications & Learning
+## 🏅 Certifications
 
-<!-- Add only certificates you have actually earned, with their verify links. -->
-- 📌 *Currently learning:* LLM agents & RAG · MLOps & CI/CD · cloud deployment
+| | Certification | Issuer | Status |
+|---|---|---|---|
+| <img src="https://img.shields.io/badge/HUAWEI-C7000B?style=flat-square&logo=huawei&logoColor=white" /> | **HCCDA-AI** · Huawei Cloud Certified Developer Associate – AI | Huawei Cloud | ✅ Valid until Nov 2028 |
+| 🎤 | Professional Speaker: Read People, Win Without a Fight | Lectera | ✅ Completed Jul 2023 |
+| 📘 | Single National Curriculum: English (online training) | School Education Department, Govt. of the Punjab (QAED, powered by PITB) | ✅ Completed |
+
+📌 *Currently learning:* LLM agents · MLOps & CI/CD · cloud deployment
 
 ---
 
