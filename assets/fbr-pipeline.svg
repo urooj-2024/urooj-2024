@@ -35,13 +35,13 @@
   <rect width="1000" height="560" rx="18" fill="url(#bg)"/>
 
   <!-- title -->
-  <text x="30" y="40" fill="#e6ebf5" font-size="20" font-weight="800">FBR Document AI Platform</text>
-  <text x="30" y="60" class="s">Federal Board of Revenue, Pakistan · OCR and classification are separate services, connected through SQL Server</text>
+  <text x="30" y="40" fill="#e6ebf5" font-size="20" font-weight="800">FBR Document AI Pipeline <tspan fill="#5eead4">= OCR service</tspan> <tspan fill="#93a1ba">+</tspan> <tspan fill="#818cf8">Classifier service</tspan></text>
+  <text x="30" y="60" class="s">Federal Board of Revenue, Pakistan · two separate services that together form one end-to-end pipeline, joined through SQL Server</text>
   <circle cx="955" cy="36" r="6" fill="#22c55e" class="blink"/><text x="940" y="40" text-anchor="end" class="s">LIVE IN PRODUCTION</text>
 
   <!-- lanes -->
-  <path class="lane" d="M20 92 H980"/><text x="30" y="110" class="lt">① OCR SERVICE</text>
-  <path class="lane" d="M20 330 H980"/><text x="30" y="348" class="lt">② CLASSIFIER SERVICE</text>
+  <path class="lane" d="M20 92 H980"/><text x="30" y="110" class="lt">① OCR SERVICE · SEPARATE</text>
+  <path class="lane" d="M20 330 H980"/><text x="30" y="348" class="lt">② CLASSIFIER SERVICE · SEPARATE</text>
 
   <!-- ===== OCR lane ===== -->
   <!-- PDFs -->
@@ -97,7 +97,7 @@
   <text x="472" y="246" class="s">text</text>
   <path class="wire" d="M760 205 H810"/>
   <path class="wire" d="M350 270 V300 H880 V264"/><path class="flow" d="M350 270 V300 H880 V264"/>
-  <text x="560" y="316" class="s">OCR results saved per page, file status updated</text>
+  <text x="290" y="317" class="s">OCR results saved per page, file status updated</text>
 
   <!-- moving packets -->
   <circle r="5" fill="#5eead4" filter="url(#glow)"><animateMotion dur="2.4s" repeatCount="indefinite" path="M180 205 H240"/></circle>
