@@ -35,7 +35,7 @@ I'm an **AI Engineer at [Bilytica](https://bilytica.com)** who builds AI systems
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,pytorch,fastapi,opencv,docker,postgres,linux,git,github,githubactions,flutter,dart&perline=12" />
+  <img src="https://skillicons.dev/icons?i=python,pytorch,fastapi,opencv,docker,linux,git,github,githubactions,flutter,dart&perline=12" />
 </p>
 
 <p align="center">
@@ -48,7 +48,7 @@ I'm an **AI Engineer at [Bilytica](https://bilytica.com)** who builds AI systems
   <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
   <img src="https://img.shields.io/badge/NVIDIA%20CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white" />
   <img src="https://img.shields.io/badge/REST%20APIs-02569B?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/SQL-003B57?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
   <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
   <img src="https://img.shields.io/badge/Huawei%20Cloud-C7000B?style=for-the-badge&logo=huawei&logoColor=white" />
 </p>
@@ -67,10 +67,10 @@ I'm an **AI Engineer at [Bilytica](https://bilytica.com)** who builds AI systems
 End-to-end system that OCRs scanned public-sector records and classifies every page automatically.
 - **Hundreds of thousands** of pages processed
 - Surya OCR on **vLLM** · **Docker** · **GPU**
-- Results in **PostgreSQL**
+- Results in **SQL Server**
 - **133-rule** classifier ([case study](https://urooj-2024.github.io/classifier.html))
 
-`Python` `vLLM` `Docker` `CUDA` `PostgreSQL`
+`Python` `vLLM` `Docker` `CUDA` `SQL Server`
 
 </td>
 <td width="50%" valign="top">
