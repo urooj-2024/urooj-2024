@@ -36,7 +36,7 @@ I'm an **AI Engineer at [Bilytica](https://bilytica.com)** who builds AI systems
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,pytorch,fastapi,opencv,docker,linux,git,github,githubactions,flutter,dart&perline=12" />
+  <img src="https://skillicons.dev/icons?i=python,pytorch,fastapi,opencv,docker,linux,git,github,githubactions,react,supabase,mysql,firebase,php,flutter,dart&perline=16" />
 </p>
 
 <p align="center">
@@ -61,6 +61,16 @@ I'm an **AI Engineer at [Bilytica](https://bilytica.com)** who builds AI systems
   <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" />
   <img src="https://img.shields.io/badge/DeepSeek%20API-4D6BFE?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Prompt%20Engineering-5EEAD4?style=for-the-badge&logoColor=black" />
+  <img src="https://img.shields.io/badge/Lovable-FF4F7B?style=for-the-badge" />
+</p>
+
+**Automation & agents**
+<p align="center">
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
+  <img src="https://img.shields.io/badge/Make.com-6D00CC?style=for-the-badge&logo=make&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenAI%20API-412991?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/DALL--E-111111?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Gmail%20%26%20LinkedIn%20APIs-0A66C2?style=for-the-badge" />
 </p>
 
 ---
@@ -146,6 +156,21 @@ flowchart LR
 | Testing | hard | ✅ local text → DB dry run → pilot |
 
 > Client code is private. Happy to talk about the architecture.
+
+### 🧪 More projects: AI apps, automations and dashboards
+<sub>Client work and proofs of concept · client names kept private</sub>
+
+| Project | What it does | Stack |
+|---|---|---|
+| 📊 **AI Profit Analytics Dashboard** | Profit, customer-profitability (whale curve), tariff/HS-code analysis, AI Q&A recommendations and a report builder for a Saudi aluminium manufacturer (AR/EN) | React · Supabase · LLM |
+| 🏥 **AI Emergency Department Command Center** | Patient flow, predicted arrivals by triage level, smart alerts, decision-support chatbot, staffing and bed simulation | React · predictive analytics · AI chatbot |
+| 💳 **AI Loan Platform** | Step-by-step loan applications, AI loan assistant, admin analytics and fraud detection | React · AI assistant |
+| 🎓 **Teacher Development Platform** | Courses, learning paths with progress, jobs board and an AI wellbeing chatbot (AR/EN) | React · Lovable · AI chatbot |
+| 🧑‍💼 **Careers & Training Program Portal** *(live)* | Program listings, applications, custom form builder (AR/EN) and an admin portal with charts | React · Supabase |
+| 🤖 **CRM Overdue-Activity Auto-Reply** | Finds overdue CRM activities, an LLM drafts a follow-up email and Gmail sends it | n8n · Supabase · LLM · Gmail |
+| 📰 **Automated LinkedIn Content Engine** | RSS news → ChatGPT post → DALL-E 3 image → auto-published to LinkedIn | Make.com · OpenAI · LinkedIn API |
+| 🧭 **AI Readiness Assessment & Blueprint** | AI readiness scores, use cases (contract monitoring, smart chat) and a Power BI reporting plan for a utilities company | AI strategy · Power BI |
+| 🍽️ **Resta: Restaurant Website** | Menu, table booking, newsletter, contact with map and an admin panel | PHP · MySQL |
 
 ### 🌐 Open-source projects
 
