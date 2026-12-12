@@ -68,7 +68,7 @@ End-to-end system that OCRs scanned public-sector records and classifies every p
 - **Hundreds of thousands** of pages processed
 - Surya OCR on **vLLM** · **Docker** · **GPU**
 - Results in **PostgreSQL**
-- **50+ rule** classifier, snapshot-tested
+- **133-rule** classifier ([case study](https://urooj-2024.github.io/classifier.html))
 
 `Python` `vLLM` `Docker` `CUDA` `PostgreSQL`
 
@@ -93,6 +93,34 @@ Right-to-left OCR with correctly formatted **RTL PDF and Word** export.
 </tr>
 </table>
 
+### 🧠 Case study: From LLM to Rule Book
+<sub>**Production · private client work** · [Read the full case study →](https://urooj-2024.github.io/classifier.html)</sub>
+
+Version 1 asked an LLM (DeepSeek) to classify **every page**. I rebuilt it as a **133-rule Python classifier** in 13 rule families, and kept the LLM only for reading the employee's name, **once per file**.
+
+```mermaid
+flowchart LR
+  subgraph V1["❌ Before: LLM on every page"]
+    A1[Page 1] --> L1[DeepSeek call]
+    A2[Page 2] --> L2[DeepSeek call]
+    A3[Page N] --> L3[DeepSeek call]
+  end
+  subgraph V2["✅ Now: Rule Book + 1 LLM call"]
+    F[File OCR] --> N[Employee name<br/>1 DeepSeek call]
+    F --> R[Rule Book<br/>133 rules]
+    R --> C[Continuation +<br/>fallback]
+    C --> DB[(SQL Server)]
+    N --> DB
+  end
+```
+
+| | v1 · LLM per page | v2 · Rule Book |
+|---|---|---|
+| LLM calls | one per page | **one per file** |
+| Same input, same output | ❌ | ✅ |
+| Why did a page get this label? | unclear | ✅ the rule ID is saved |
+| Testing | hard | ✅ local text → DB dry run → pilot |
+
 > Client code is private. Happy to talk about the architecture.
 
 ### 🌐 Open-source projects
@@ -111,7 +139,7 @@ Right-to-left OCR with correctly formatted **RTL PDF and Word** export.
 **AI Engineer · Bilytica** &nbsp;·&nbsp; *2025 – Present* &nbsp;·&nbsp; Pakistan
 - Built and run a production OCR + document classification pipeline over hundreds of thousands of scanned pages.
 - Deployed vision-language OCR models with vLLM in Docker on GPU infrastructure.
-- Designed a 50+ rule classification engine with snapshot-based regression testing on PostgreSQL.
+- Replaced per-page LLM (DeepSeek) classification with a 133-rule Python classifier: one LLM call per file instead of one per page, and every label traceable to its rule.
 - Built a RAG-based document chatbot (retrieval backend, APIs and web frontend).
 - Delivered multilingual (Urdu/Arabic) OCR with RTL-aware PDF and Word export.
 
