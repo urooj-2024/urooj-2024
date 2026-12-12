@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 230" width="1200" height="230" font-family="Inter,Segoe UI,Arial,sans-serif">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0b0f17"/><stop offset=".5" stop-color="#1e3a5f"/><stop offset="1" stop-color="#5eead4"/>
+    </linearGradient>
+    <linearGradient id="t" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e6ebf5"/><stop offset=".5" stop-color="#5eead4"/><stop offset="1" stop-color="#e6ebf5"/>
+      <animate attributeName="x1" values="-1;1" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0;2" dur="6s" repeatCount="indefinite"/>
+    </linearGradient>
+    <style>
+      .w1{animation:wave 9s ease-in-out infinite}
+      .w2{animation:wave 12s ease-in-out infinite reverse;opacity:.5}
+      .in{opacity:0;animation:fade 1.2s ease-out forwards}
+      .d2{animation-delay:.5s}
+      .dot{animation:tw 3s ease-in-out infinite}
+      @keyframes wave{0%,100%{transform:translateX(0)}50%{transform:translateX(-60px)}}
+      @keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+      @keyframes tw{0%,100%{opacity:.2}50%{opacity:1}}
+    </style>
+  </defs>
+  <rect width="1200" height="230" fill="url(#g)"/>
+  <g fill="#ffffff">
+    <circle class="dot" cx="120" cy="40" r="2"/><circle class="dot" cx="300" cy="70" r="1.6" style="animation-delay:1s"/>
+    <circle class="dot" cx="980" cy="36" r="2" style="animation-delay:.5s"/><circle class="dot" cx="1110" cy="90" r="1.6" style="animation-delay:1.6s"/>
+    <circle class="dot" cx="760" cy="28" r="1.4" style="animation-delay:2.2s"/><circle class="dot" cx="470" cy="34" r="1.4" style="animation-delay:.8s"/>
+  </g>
+  <path class="w2" fill="#0b0f17" d="M-100 175 C 100 140, 300 210, 500 178 S 900 140, 1100 180 S 1300 170, 1400 175 V 230 H -100 Z"/>
+  <path class="w1" fill="#0d1117" d="M-100 190 C 150 160, 350 225, 600 195 S 1000 165, 1300 200 V 230 H -100 Z"/>
+  <text class="in" x="600" y="98" text-anchor="middle" font-size="58" font-weight="800" fill="url(#t)">Urooj Sohail</text>
+  <text class="in d2" x="600" y="138" text-anchor="middle" font-size="19" fill="#cbd5e1">AI Engineer · Document AI · OCR · RAG · Claude Code &amp; Cursor</text>
+</svg>
