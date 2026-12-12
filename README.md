@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0f17,50:1e3a5f,100:5eead4&height=200&section=header&text=Urooj%20Sohail&fontSize=56&fontColor=e6ebf5&fontAlignY=36&desc=AI%20Engineer%20%C2%B7%20Document%20AI%20%C2%B7%20OCR%20%C2%B7%20RAG%20%C2%B7%20Claude%20Code%20%26%20Cursor&descSize=18&descAlignY=58&animation=fadeIn" width="100%" />
+<img src="https://raw.githubusercontent.com/urooj-2024/urooj-2024/main/assets/header.svg" width="100%" alt="Urooj Sohail · AI Engineer" />
 
 <p align="center">
   <a href="https://urooj-2024.github.io">
@@ -218,9 +218,6 @@ flowchart LR
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=urooj-2024&theme=tokyonight&hide_border=true" />
 </p>
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=urooj-2024&theme=tokyo-night&hide_border=true&area=true" />
-</p>
 
 <p align="center">
   <picture>
@@ -233,4 +230,4 @@ flowchart LR
 
 <p align="center">💬 Open to AI Engineering roles and collaborations in Document AI, LLMs and production ML.</p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5eead4,50:1e3a5f,100:0b0f17&height=120&section=footer" width="100%" />
+<img src="https://raw.githubusercontent.com/urooj-2024/urooj-2024/main/assets/footer.svg" width="100%" alt="" />
