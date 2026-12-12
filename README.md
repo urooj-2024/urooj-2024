@@ -35,7 +35,7 @@ I'm an **AI Engineer at [Bilytica](https://bilytica.com)** who builds AI systems
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,pytorch,docker,postgres,linux,git,github,flutter,dart,vscode&perline=10" />
+  <img src="https://skillicons.dev/icons?i=python,pytorch,fastapi,opencv,docker,postgres,linux,git,github,githubactions,flutter,dart&perline=12" />
 </p>
 
 <p align="center">
@@ -44,6 +44,7 @@ I'm an **AI Engineer at [Bilytica](https://bilytica.com)** who builds AI systems
   <img src="https://img.shields.io/badge/RAG-6E40C9?style=for-the-badge" />
   <img src="https://img.shields.io/badge/AI%20Agents-FF6F00?style=for-the-badge" />
   <img src="https://img.shields.io/badge/OCR%20%2F%20Document%20AI-0F9D58?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
   <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
   <img src="https://img.shields.io/badge/NVIDIA%20CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white" />
   <img src="https://img.shields.io/badge/REST%20APIs-02569B?style=for-the-badge" />
