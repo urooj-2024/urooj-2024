@@ -7,6 +7,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/urooj-sohail-7ab089317/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://urooj-2024.github.io"><img src="https://img.shields.io/badge/Portfolio-0b0f17?style=for-the-badge&logo=googlechrome&logoColor=5eead4" /></a>
 </p>
 
 ---
