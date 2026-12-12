@@ -1,8 +1,8 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0f17,50:1e3a5f,100:5eead4&height=200&section=header&text=Urooj%20Sohail&fontSize=56&fontColor=e6ebf5&fontAlignY=36&desc=AI%20Engineer%20%C2%B7%20Document%20AI%20%C2%B7%20OCR%20%C2%B7%20RAG%20%C2%B7%20LLM%20Serving&descSize=18&descAlignY=58&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0f17,50:1e3a5f,100:5eead4&height=200&section=header&text=Urooj%20Sohail&fontSize=56&fontColor=e6ebf5&fontAlignY=36&desc=AI%20Engineer%20%C2%B7%20Document%20AI%20%C2%B7%20OCR%20%C2%B7%20RAG%20%C2%B7%20Claude%20Code%20%26%20Cursor&descSize=18&descAlignY=58&animation=fadeIn" width="100%" />
 
 <p align="center">
   <a href="https://urooj-2024.github.io">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=5EEAD4&center=true&vCenter=true&width=650&lines=Building+production+Document+AI+pipelines;Serving+vision-language+models+with+vLLM;RAG+chatbots+over+large+document+sets;OCR+%E2%86%92+Classification+%E2%86%92+Structured+Data;Huawei+Cloud+Certified+%E2%80%94+HCCDA-AI" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=5EEAD4&center=true&vCenter=true&width=650&lines=Building+production+Document+AI+pipelines;OCR+service+%2B+Classifier+%3D+one+FBR+pipeline;Shipping+faster+with+Claude+Code+%26+Cursor;Serving+vision-language+models+with+vLLM;RAG+chatbots+over+large+document+sets;OCR+%E2%86%92+Classification+%E2%86%92+Structured+Data;Huawei+Cloud+Certified+%E2%80%94+HCCDA-AI" alt="Typing SVG" />
   </a>
 </p>
 
