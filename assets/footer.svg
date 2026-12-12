@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" width="1200" height="120">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5eead4"/><stop offset=".5" stop-color="#1e3a5f"/><stop offset="1" stop-color="#0b0f17"/>
+    </linearGradient>
+    <style>
+      .w1{animation:wave 10s ease-in-out infinite}
+      .w2{animation:wave 13s ease-in-out infinite reverse;opacity:.55}
+      @keyframes wave{0%,100%{transform:translateX(0)}50%{transform:translateX(-60px)}}
+    </style>
+  </defs>
+  <path class="w2" fill="url(#g)" d="M-100 50 C 150 20, 350 80, 600 45 S 1000 15, 1400 55 V 120 H -100 Z"/>
+  <path class="w1" fill="url(#g)" d="M-100 70 C 200 40, 400 100, 650 65 S 1050 40, 1400 75 V 120 H -100 Z"/>
+</svg>
