@@ -160,17 +160,59 @@ flowchart LR
 ### 🧪 More projects: AI apps, automations and dashboards
 <sub>Client work and proofs of concept</sub>
 
-| Project | What it does | Stack |
-|---|---|---|
-| 📊 **ALUPCO AI Profit Analytics Dashboard** | Profit, customer-profitability (whale curve), tariff/HS-code analysis, AI Q&A recommendations and a report builder for ALUPCO, a Saudi aluminium manufacturer (AR/EN) | React · Supabase · LLM |
-| 🏥 **AI Emergency Department Command Center** | Patient flow, predicted arrivals by triage level, smart alerts, decision-support chatbot, staffing and bed simulation | React · predictive analytics · AI chatbot |
-| 💳 **AI Loan Platform** | Step-by-step loan applications, AI loan assistant, admin analytics and fraud detection | React · AI assistant |
-| 🎓 **Aanaab Teacher Development Platform** | Saudi teacher training: courses, learning paths with progress, jobs board and an AI wellbeing chatbot (AR/EN) | React · Lovable · AI chatbot |
-| 🧑‍💼 **AZM Careers & Training Program Portal** *(live)* | Program listings, applications, custom form builder (AR/EN) and an admin portal with charts | React · Supabase |
-| 🤖 **CRM Overdue-Activity Auto-Reply** | Finds overdue CRM activities, an LLM drafts a follow-up email and Gmail sends it | n8n · Supabase · LLM · Gmail |
-| 📰 **Automated LinkedIn Content Engine** | RSS news → ChatGPT post → DALL-E 3 image → auto-published to LinkedIn | Make.com · OpenAI · LinkedIn API |
-| 🧭 **AI Readiness Assessment & Blueprint** | AI readiness scores, use cases (contract monitoring, smart chat) and a Power BI reporting plan for a utilities company | AI strategy · Power BI |
-| 🍽️ **Resta: Restaurant Website** | Menu, table booking, newsletter, contact with map and an admin panel | PHP · MySQL |
+<details open>
+<summary><b>📰 Automated LinkedIn Content Engine</b>: RSS news → ChatGPT post → DALL·E 3 image → auto-published to LinkedIn. <sub><code>Make.com · OpenAI · LinkedIn API</code></sub></summary>
+<br/>
+<img src="https://raw.githubusercontent.com/urooj-2024/urooj-2024/main/assets/flows/linkedin-engine.svg" width="100%" alt="📰 Automated LinkedIn Content Engine workflow" />
+</details>
+
+<details open>
+<summary><b>🤖 CRM Overdue-Activity Auto-Reply</b>: Finds overdue CRM activities, an LLM drafts the follow-up, Gmail sends it. <sub><code>n8n · Supabase · LLM · Gmail</code></sub></summary>
+<br/>
+<img src="https://raw.githubusercontent.com/urooj-2024/urooj-2024/main/assets/flows/crm-autoreply.svg" width="100%" alt="🤖 CRM Overdue-Activity Auto-Reply workflow" />
+</details>
+
+<details open>
+<summary><b>📊 ALUPCO AI Profit Analytics</b>: Profit, whale curve, tariff/HS-code analysis, AI Q&A and a report builder (AR/EN). <sub><code>React · Supabase · LLM</code></sub></summary>
+<br/>
+<img src="https://raw.githubusercontent.com/urooj-2024/urooj-2024/main/assets/flows/alupco.svg" width="100%" alt="📊 ALUPCO AI Profit Analytics workflow" />
+</details>
+
+<details open>
+<summary><b>🏥 AI Emergency Department Command Center</b>: Patient flow, triage predictions, smart alerts, decision-support chat, simulation lab. <sub><code>React · predictive analytics · AI</code></sub></summary>
+<br/>
+<img src="https://raw.githubusercontent.com/urooj-2024/urooj-2024/main/assets/flows/ed-command.svg" width="100%" alt="🏥 AI Emergency Department Command Center workflow" />
+</details>
+
+<details open>
+<summary><b>💳 AI Loan Platform</b>: Step-by-step applications, AI loan assistant, fraud checks and admin analytics. <sub><code>React · AI assistant</code></sub></summary>
+<br/>
+<img src="https://raw.githubusercontent.com/urooj-2024/urooj-2024/main/assets/flows/loan.svg" width="100%" alt="💳 AI Loan Platform workflow" />
+</details>
+
+<details open>
+<summary><b>🎓 Aanaab Teacher Development Platform</b>: Saudi teacher training: courses, learning paths, jobs board, AI wellbeing chat. <sub><code>React · Lovable · AI chatbot</code></sub></summary>
+<br/>
+<img src="https://raw.githubusercontent.com/urooj-2024/urooj-2024/main/assets/flows/aanaab.svg" width="100%" alt="🎓 Aanaab Teacher Development Platform workflow" />
+</details>
+
+<details open>
+<summary><b>🧑‍💼 AZM Careers & Training Portal (live)</b>: Programs, applications, custom AR/EN form builder and an admin pipeline. <sub><code>React · Supabase</code></sub></summary>
+<br/>
+<img src="https://raw.githubusercontent.com/urooj-2024/urooj-2024/main/assets/flows/azm.svg" width="100%" alt="🧑‍💼 AZM Careers & Training Portal (live) workflow" />
+</details>
+
+<details open>
+<summary><b>🧭 AI Readiness Assessment & Blueprint</b>: Readiness scores, AI use cases and a Power BI roadmap for a utilities company. <sub><code>AI strategy · Power BI</code></sub></summary>
+<br/>
+<img src="https://raw.githubusercontent.com/urooj-2024/urooj-2024/main/assets/flows/ai-readiness.svg" width="100%" alt="🧭 AI Readiness Assessment & Blueprint workflow" />
+</details>
+
+<details open>
+<summary><b>🍽️ Resta: Restaurant Website</b>: Menu, table booking, contact and an admin panel. <sub><code>PHP · MySQL</code></sub></summary>
+<br/>
+<img src="https://raw.githubusercontent.com/urooj-2024/urooj-2024/main/assets/flows/resta.svg" width="100%" alt="🍽️ Resta: Restaurant Website workflow" />
+</details>
 
 ### 🌐 Open-source projects
 
